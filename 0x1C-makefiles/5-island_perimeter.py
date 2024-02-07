@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+import utils.transport
+import utils.session
 """This Defines an island perimeter measuring function."""
 
 
